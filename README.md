@@ -1,6 +1,8 @@
 
 •———–——— .𖥔 ݁ ˖🪐.𖥔 ݁ ˖ ———–———•
 
+<img width="500" height="209" alt="image" src="https://github.com/user-attachments/assets/4dd0fde5-3ff0-4238-82bb-5cdcd46cf730" />
+
  hi there! :D
  
  **ᯓ★ call me Noah!**
@@ -14,13 +16,15 @@
 
 •———–——— .𖥔 ݁ ˖🛸.𖥔 ݁ ˖ ———–———•
 
+### basic information!
+
 🦕𖦹⋆｡˚ 
 *dni if: racist, proshipper, homophobe, transphobe, zoophile, or just problematic generally*
 
-<img width="245" height="200" alt="image" src="https://github.com/user-attachments/assets/7c3a3924-1235-4012-81d2-43598b20bc76" />
+<img width="671" height="221" alt="image" src="https://github.com/user-attachments/assets/29c8eec9-f4bd-4fa1-9628-2b4fd642a63a" />
 
 🪶٠࣪⭑ 
-MCR, dinosaur, astronomy, Marvel, MJ fans pls int!!
+i really like Michael Jackson, if you couldn’t tell; i also love dinosaurs, Marvel, and astronomy!
 
 🎱⋆ ݁. 
 my wifi isn’t the best, so i often disconnect for short periods. 
@@ -28,12 +32,17 @@ my wifi isn’t the best, so i often disconnect for short periods.
 🕯️𖦹. ݁ 
 i’m also a very busy person, so if i leave without saying something don’t take it personally!!
 
+🪦 ✯.°
+i don’t mind role playing but please let me know the premise and what style you’re looking for beforehand! 
+
+*no erp though, i’m a minor and it’s generally gross imo*
+
 •———–——— .𖥔 ݁ ˖🛰️.𖥔 ݁ ˖ ———–———•
 
-<img width="500" height="280" alt="image" src="https://github.com/user-attachments/assets/87d0930c-551e-4131-bb3f-b6cf252fa8da" />
+<img width="389" height="259" alt="image" src="https://github.com/user-attachments/assets/278a2ea7-8c2c-4c4b-abbb-696665947584" />
 
 bye bye! ٠࣪✧
 
-*check my straw page for more info! :3*
+*check my straw page for more info! ^^*
 
 •———–——— .𖥔 ݁ ˖🪐.𖥔 ݁ ˖ ———–———•
