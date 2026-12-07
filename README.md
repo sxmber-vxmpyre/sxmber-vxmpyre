@@ -3,46 +3,42 @@
 <img width="750" height="150" alt="image" src="https://github.com/user-attachments/assets/c6f6da05-b98c-420f-b2dd-d4d35b9f491d" />
 
 
- hi there! :D
+ʜɪ ᴛʜᴇʀᴇ! :ᴅ
  
- **ᯓ★ call me Noah!**
+###  **ᯓ★ ᴄᴀʟʟ ᴍᴇ ɴᴏᴀʜ!**
  
 •———–——— .𖥔 ݁ ˖🛰️.𖥔 ݁ ˖ ———–———•
 
 <img width="500" height="280" alt="image" src="https://github.com/user-attachments/assets/2cae2885-cd17-4ce7-8029-2aed7e6ac964" />
 
 🦇﹒౨ৎ˚₊
-***"destroy something to make it beautiful, but don't destroy me."***
+***"ᴅᴇꜱᴛʀᴏʏ ꜱᴏᴍᴇᴛʜɪɴɢ ᴛᴏ ᴍᴀᴋᴇ ɪᴛ ʙᴇᴀᴜᴛɪꜰᴜʟ, ʙᴜᴛ ᴅᴏɴ'ᴛ ᴅᴇꜱᴛʀᴏʏ ᴍᴇ."***
 
 •———–——— .𖥔 ݁ ˖🛸.𖥔 ݁ ˖ ———–———•
 
-### basic information!
+#### ʙᴀꜱɪᴄ ɪɴꜰᴏʀᴍᴀᴛɪᴏɴ!
 
 🦕𖦹⋆｡˚ 
-*dni if: racist, proshipper, homophobe, transphobe, zoophile, or just problematic generally*
+*ᴅɴɪ ɪꜰ : ʀᴀᴄɪꜱᴛ, ᴘʀᴏꜱʜɪᴘᴘᴇʀ, ʜᴏᴍᴏᴘʜᴏʙᴇ, ᴛʀᴀɴꜱᴘʜᴏʙᴇ, ᴢᴏᴏᴘʜɪʟᴇ, ᴏʀ ᴊᴜꜱᴛ ᴘʀᴏʙʟᴇᴍᴀᴛɪᴄ ɢᴇɴᴇʀᴀʟʟʏ*
 
 <img width="671" height="221" alt="image" src="https://github.com/user-attachments/assets/29c8eec9-f4bd-4fa1-9628-2b4fd642a63a" />
 
-🪶٠࣪⭑ 
-i really like Michael Jackson, if you couldn’t tell; i also love dinosaurs, Marvel, and astronomy!
+🪶٠࣪⭑ ɪ ʀᴇᴀʟʟʏ ʟɪᴋᴇ ᴍɪᴄʜᴀᴇʟ ᴊᴀᴄᴋꜱᴏɴ, ɪꜰ ʏᴏᴜ ᴄᴏᴜʟᴅɴ’ᴛ ᴛᴇʟʟ; ɪ ᴀʟꜱᴏ ʟᴏᴠᴇ ᴅɪɴᴏꜱᴀᴜʀꜱ, ᴍᴀʀᴠᴇʟ, ᴀɴᴅ ᴀꜱᴛʀᴏɴᴏᴍʏ!
 
-🎱⋆ ݁. 
-my wifi isn’t the best, so i often disconnect for short periods. 
+🎱⋆ ݁. ᴍʏ ᴡɪꜰɪ ɪꜱɴ’ᴛ ᴛʜᴇ ʙᴇꜱᴛ, ꜱᴏ ɪ ᴏꜰᴛᴇɴ ᴅɪꜱᴄᴏɴɴᴇᴄᴛ ꜰᴏʀ ꜱʜᴏʀᴛ ᴘᴇʀɪᴏᴅꜱ.
 
-🕯️𖦹. ݁ 
-i’m also a very busy person, so if i leave without saying something don’t take it personally!!
+🕯️𖦹. ݁ ɪ’ᴍ ᴀʟꜱᴏ ᴀ ᴠᴇʀʏ ʙᴜꜱʏ ᴘᴇʀꜱᴏɴ, ꜱᴏ ɪꜰ ɪ ʟᴇᴀᴠᴇ ᴡɪᴛʜᴏᴜᴛ ꜱᴀʏɪɴɢ ꜱᴏᴍᴇᴛʜɪɴɢ ᴅᴏɴ’ᴛ ᴛᴀᴋᴇ ɪᴛ ᴘᴇʀꜱᴏɴᴀʟʟʏ!!
 
-🪦 ✯.°
-i don’t mind role playing but please let me know the premise and what style you’re looking for beforehand! 
-
-*no erp though, i’m a minor and it’s generally gross imo*
+🪦 ✯.° ɪ ᴅᴏɴ’ᴛ ᴍɪɴᴅ ʀᴏʟᴇᴘʟᴀʏɪɴɢ, ʙᴜᴛ ᴘʟᴇᴀꜱᴇ ʟᴇᴛ ᴍᴇ ᴋɴᴏᴡ ᴛʜᴇ ᴘʀᴇᴍɪꜱᴇ ᴀɴᴅ ᴡʜᴀᴛ ꜱᴛʏʟᴇ ʏᴏᴜ’ʀᴇ ʟᴏᴏᴋɪɴɢ ꜰᴏʀ ʙᴇꜰᴏʀᴇʜᴀɴᴅ!
+ 
+*ɴᴏ ᴇʀᴘ ᴛʜᴏᴜɢʜ, ɪ’ᴍ ᴀ ᴍɪɴᴏʀ ᴀɴᴅ ɪᴛ’ꜱ ɢᴇɴᴇʀᴀʟʟʏ ɢʀᴏꜱꜱ ɪᴍᴏ*
 
 •———–——— .𖥔 ݁ ˖🛰️.𖥔 ݁ ˖ ———–———•
 
 <img width="389" height="259" alt="image" src="https://github.com/user-attachments/assets/278a2ea7-8c2c-4c4b-abbb-696665947584" />
 
-bye bye! ٠࣪✧
+ʙʏᴇ ʙʏᴇ! ٠࣪✧
 
-*check my straw page for more info! ^^*
+*ᴄʜᴇᴄᴋ ᴍʏ ꜱᴛʀᴀᴡ ᴘᴀɢᴇ ꜰᴏʀ ᴍᴏʀᴇ ɪɴꜰᴏ! ^^*
 
 •———–——— .𖥔 ݁ ˖🪐.𖥔 ݁ ˖ ———–———•
