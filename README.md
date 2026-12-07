@@ -1,7 +1,7 @@
-
 •———–——— .𖥔 ݁ ˖🪐.𖥔 ݁ ˖ ———–———•
 
-<img width="500" height="209" alt="image" src="https://github.com/user-attachments/assets/4dd0fde5-3ff0-4238-82bb-5cdcd46cf730" />
+<img width="750" height="150" alt="image" src="https://github.com/user-attachments/assets/c6f6da05-b98c-420f-b2dd-d4d35b9f491d" />
+
 
  hi there! :D
  
