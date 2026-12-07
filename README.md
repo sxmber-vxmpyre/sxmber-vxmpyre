@@ -1,9 +1,6 @@
-<img width="332" height="212" alt="image" src="https://github.com/user-attachments/assets/ce5430d2-6962-486d-a55e-10f8203146cf" />
-
 •———–——— .𖥔 ݁ ˖🪐.𖥔 ݁ ˖ ———–———•
 
-<img width="750" height="150" alt="image" src="https://github.com/user-attachments/assets/c6f6da05-b98c-420f-b2dd-d4d35b9f491d" />
-
+<img width="1196" height="250" alt="image" src="https://github.com/user-attachments/assets/9b87156c-8a45-4878-8153-a5d938090b0b" />
 
 ʜɪ ᴛʜᴇʀᴇ! :ᴅ
  
@@ -11,25 +8,31 @@
  
 •———–——— .𖥔 ݁ ˖🛰️.𖥔 ݁ ˖ ———–———•
 
-<img width="500" height="280" alt="image" src="https://github.com/user-attachments/assets/2cae2885-cd17-4ce7-8029-2aed7e6ac964" />
+<img width="250" height="140" alt="image" src="https://github.com/user-attachments/assets/2cae2885-cd17-4ce7-8029-2aed7e6ac964" />
 
 🦇﹒౨ৎ˚₊
 ***"ᴅᴇꜱᴛʀᴏʏ ꜱᴏᴍᴇᴛʜɪɴɢ ᴛᴏ ᴍᴀᴋᴇ ɪᴛ ʙᴇᴀᴜᴛɪꜰᴜʟ, ʙᴜᴛ ᴅᴏɴ'ᴛ ᴅᴇꜱᴛʀᴏʏ ᴍᴇ."***
 
 •———–——— .𖥔 ݁ ˖🛸.𖥔 ݁ ˖ ———–———•
 
+<img width="705" height="147" alt="image" src="https://github.com/user-attachments/assets/c00f120c-2b8f-45c8-a8c7-e840fc022358" />
+
 #### ʙᴀꜱɪᴄ ɪɴꜰᴏʀᴍᴀᴛɪᴏɴ!
 
 🦕𖦹⋆｡˚ 
 *ᴅɴɪ ɪꜰ : ʀᴀᴄɪꜱᴛ, ᴘʀᴏꜱʜɪᴘᴘᴇʀ, ʜᴏᴍᴏᴘʜᴏʙᴇ, ᴛʀᴀɴꜱᴘʜᴏʙᴇ, ᴢᴏᴏᴘʜɪʟᴇ, ᴏʀ ᴊᴜꜱᴛ ᴘʀᴏʙʟᴇᴍᴀᴛɪᴄ ɢᴇɴᴇʀᴀʟʟʏ*
 
-<img width="671" height="221" alt="image" src="https://github.com/user-attachments/assets/29c8eec9-f4bd-4fa1-9628-2b4fd642a63a" />
-
 🪶٠࣪⭑ ɪ ʀᴇᴀʟʟʏ ʟɪᴋᴇ ᴍɪᴄʜᴀᴇʟ ᴊᴀᴄᴋꜱᴏɴ, ɪꜰ ʏᴏᴜ ᴄᴏᴜʟᴅɴ’ᴛ ᴛᴇʟʟ; ɪ ᴀʟꜱᴏ ʟᴏᴠᴇ ᴅɪɴᴏꜱᴀᴜʀꜱ, ᴍᴀʀᴠᴇʟ, ᴀɴᴅ ᴀꜱᴛʀᴏɴᴏᴍʏ!
+
+<img width="200" height="145" alt="image" src="https://github.com/user-attachments/assets/1eb9d845-376b-475b-8375-71db7450e06b" />
+
 
 🎱⋆ ݁. ᴍʏ ᴡɪꜰɪ ɪꜱɴ’ᴛ ᴛʜᴇ ʙᴇꜱᴛ, ꜱᴏ ɪ ᴏꜰᴛᴇɴ ᴅɪꜱᴄᴏɴɴᴇᴄᴛ ꜰᴏʀ ꜱʜᴏʀᴛ ᴘᴇʀɪᴏᴅꜱ.
 
 🕯️𖦹. ݁ ɪ’ᴍ ᴀʟꜱᴏ ᴀ ᴠᴇʀʏ ʙᴜꜱʏ ᴘᴇʀꜱᴏɴ, ꜱᴏ ɪꜰ ɪ ʟᴇᴀᴠᴇ ᴡɪᴛʜᴏᴜᴛ ꜱᴀʏɪɴɢ ꜱᴏᴍᴇᴛʜɪɴɢ ᴅᴏɴ’ᴛ ᴛᴀᴋᴇ ɪᴛ ᴘᴇʀꜱᴏɴᴀʟʟʏ!!
+
+<img width="240" height="180" alt="image" src="https://github.com/user-attachments/assets/1a3de011-35d1-4c99-98a6-28401b029bab" />
+
 
 🪦 ✯.° ɪ ᴅᴏɴ’ᴛ ᴍɪɴᴅ ʀᴏʟᴇᴘʟᴀʏɪɴɢ, ʙᴜᴛ ᴘʟᴇᴀꜱᴇ ʟᴇᴛ ᴍᴇ ᴋɴᴏᴡ ᴛʜᴇ ᴘʀᴇᴍɪꜱᴇ ᴀɴᴅ ᴡʜᴀᴛ ꜱᴛʏʟᴇ ʏᴏᴜ’ʀᴇ ʟᴏᴏᴋɪɴɢ ꜰᴏʀ ʙᴇꜰᴏʀᴇʜᴀɴᴅ!
  
@@ -37,7 +40,7 @@
 
 •———–——— .𖥔 ݁ ˖🛰️.𖥔 ݁ ˖ ———–———•
 
-<img width="389" height="259" alt="image" src="https://github.com/user-attachments/assets/278a2ea7-8c2c-4c4b-abbb-696665947584" />
+<img width="195" height="130" alt="image" src="https://github.com/user-attachments/assets/278a2ea7-8c2c-4c4b-abbb-696665947584" />
 
 ʙʏᴇ ʙʏᴇ! ٠࣪✧
 
