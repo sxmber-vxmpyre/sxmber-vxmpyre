@@ -1,3 +1,5 @@
+<img width="332" height="212" alt="image" src="https://github.com/user-attachments/assets/ce5430d2-6962-486d-a55e-10f8203146cf" />
+
 •———–——— .𖥔 ݁ ˖🪐.𖥔 ݁ ˖ ———–———•
 
 <img width="750" height="150" alt="image" src="https://github.com/user-attachments/assets/c6f6da05-b98c-420f-b2dd-d4d35b9f491d" />
